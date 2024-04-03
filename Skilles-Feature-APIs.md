@@ -57,3 +57,15 @@ Responses:<br>
 204: Skill deleted successfully<br>
 404: Not Found - Skill not found or not owned by the user.<br>
 500: Internal server error.<br>
+
+* ### get all Users with specific Skill<br>
+URL:/api/skills/{skillName}<br>
+methid:GET <br>
+Description:This endpoint retrieves information about users who possess a specific skill to work or employ them  .<br>
+Parameters:skillName (required): The name of the skill to search for.<br>
+body request:<br>
+<img src="https://github.com/AsmaaSaleh1/CommuniCraft/assets/89479169/bcc57e88-35d9-415c-9d75-c5bc25190c4b" width="700"><br>
+Responses:<br>
+200 OK: Successful operation. Returns an array of user objects.<br>
+400 Bad Request: Missing or invalid skillName parameter.<br>
+500 Internal Server Error: An error occurred on the server.<br>
