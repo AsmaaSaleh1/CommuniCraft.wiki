@@ -1,0 +1,1 @@
+The Task Management API is designed to facilitate the management of tasks within projects for efficient collaboration and organization. It allows users to perform various operations such as adding, editing, getting, and deleting tasks associated with specific users and projects.
